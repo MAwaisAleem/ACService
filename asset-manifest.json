@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/ACService/static/css/main.f9abb565.css",
+    "main.js": "/ACService/static/js/main.7b5d7e1c.js",
+    "index.html": "/ACService/index.html",
+    "main.f9abb565.css.map": "/ACService/static/css/main.f9abb565.css.map",
+    "main.7b5d7e1c.js.map": "/ACService/static/js/main.7b5d7e1c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f9abb565.css",
+    "static/js/main.7b5d7e1c.js"
+  ]
+}
